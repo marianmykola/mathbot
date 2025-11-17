@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  mathbot:
+    build: .
+    container_name: mathBot
+    env_file:
+      - .env
+    restart: unless-stopped
